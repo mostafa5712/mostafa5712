@@ -32,12 +32,18 @@ site:     https://mostafa5712.github.io
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
 | [**@mostafa Bio-Link**](https://github.com/mostafa5712/mostafa5712.github.io) | Bloodmoon glassmorphism bio-link site with live Discord presence, video background, view counter & audio player | `HTML` `CSS` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/) |
-| [**Projects Hub**](https://mostafa5712.github.io/projects/) | Portal hosting all 6 interactive mini-apps (search & category filters) | `HTML` `CSS` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/) |
+| [**Projects Hub**](https://mostafa5712.github.io/projects/) | Portal hosting all **12** interactive mini-apps + cute draggable Ice Bear companion | `HTML` `CSS` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/) |
 | **VALO Crosshair Lab** | VALORANT crosshair designer with map tones, presets, favorites & real import/export codes | `Canvas` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/valo-crosshair/) |
+| **VALO Strat Board** | Tactical whiteboard (Ascent/Bind/Haven/Split/Lotus) with arrows, utility & PNG export | `Canvas` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/valo-strat-board/) |
+| **VALO Sens Calculator** | Exact yaw converter (`eDPI` & `cm/360°`) across 6 FPS titles | `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/valo-sens-calc/) |
 | **Aim Lab Web** | Gridshot, Flick, Tracking & Reaction Time trainer with SFX and saved high scores | `Canvas` `Web Audio` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/aim-lab-web/) |
+| **Code Snippet Studio** | Carbon/Ray.so-style code screenshot studio with syntax highlighting & PNG export | `Canvas` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/code-snippet-studio/) |
+| **Typing Arena** | English & Arabic (RTL) typing speed test with live WPM chart & high scores | `SVG` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/typing-arena/) |
+| **Audio Visualizer** | Live Web Audio FFT visualizer (Radial, Bars, Wave) for Mockingbird or local MP3s | `Web Audio` `Canvas` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/audio-visualizer/) |
 | **Focus Station** | Pomodoro timer + procedural ambient sound mixer & persistent task list | `Web Audio` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/focus-station/) |
 | **Discord Card Builder** | Live Lanyard profile card designer with PNG, HTML & Markdown export | `Lanyard` `Canvas` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/discord-card-builder/) |
 | **Vault Tools** | Offline dev toolbox (Password, JSON, Base64/URL, Gradients, SHA & Regex) | `Web Crypto` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/vault-tools/) |
+| **PC Build Planner** | Rig builder with socket/PSU checks & USD ↔ EGP budget conversion | `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/pc-build-planner/) |
 | **Gaming Hub** | Editable `games.json` game shelf with filters, ratings & live Discord badge | `JSON` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/gaming-hub/) |
 | [**mycv**](https://github.com/mostafa5712/mycv) | Personal CV / resume webpage deployed via GitHub Pages with Python update helpers | `HTML` `Python` | [**Open&nbsp;↗**](https://mostafa5712.github.io/mycv/) |
 
