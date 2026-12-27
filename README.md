@@ -4,7 +4,7 @@
 
   <br /><br />
 
-  [![Bio Site](https://img.shields.io/badge/Live_Site-mostafa5712.github.io-a78bfa?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d0d14)](https://mostafa5712.github.io/)
+  [![Bio Site](https://img.shields.io/badge/Live_Site-mostafa5712.github.io-ef4444?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d0d14)](https://mostafa5712.github.io/)
   [![X](https://img.shields.io/badge/X-@vgfgv58-f4f4f5?style=for-the-badge&logo=x&logoColor=white&labelColor=0d0d14)](https://x.com/vgfgv58)
   [![Instagram](https://img.shields.io/badge/Instagram-@mostafury-e1306c?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d0d14)](https://instagram.com/mostafury)
   [![Telegram](https://img.shields.io/badge/Telegram-@xcxfxccd-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d0d14)](https://t.me/xcxfxccd)
@@ -31,8 +31,8 @@ site:     https://mostafa5712.github.io
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| [**mostafa5712.github.io**](https://github.com/mostafa5712/mostafa5712.github.io) | Personal glassmorphism bio-link site with fullscreen video background, particle effects, custom audio player, and live Discord presence via Lanyard | `HTML` `CSS` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/) |
-| [**mycv**](https://github.com/mostafa5712/mycv) | Personal CV / resume webpage deployed via GitHub Pages | `HTML` | [**Open&nbsp;↗**](https://mostafa5712.github.io/mycv/) |
+| [**mostafa5712.github.io**](https://github.com/mostafa5712/mostafa5712.github.io) | Bloodmoon glassmorphism bio-link site with live Discord presence (Lanyard), video background, real view counter, theme switcher, particles & playlist-ready audio player | `HTML` `CSS` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/) |
+| [**mycv**](https://github.com/mostafa5712/mycv) | Personal CV / resume webpage deployed via GitHub Pages with Python update helpers | `HTML` `Python` | [**Open&nbsp;↗**](https://mostafa5712.github.io/mycv/) |
 
 ---
 
@@ -43,9 +43,22 @@ site:     https://mostafa5712.github.io
   ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0d0d14)
   ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=0d0d14)
   ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=0d0d14)
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0d0d14)
   ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d0d14)
   ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=0d0d14)
 
+</div>
+
+---
+
+### Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mostafa5712/mostafa5712/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mostafa5712/mostafa5712/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/mostafa5712/mostafa5712/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </div>
 
 ---
