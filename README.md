@@ -31,7 +31,14 @@ site:     https://mostafa5712.github.io
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| [**mostafa5712.github.io**](https://github.com/mostafa5712/mostafa5712.github.io) | Bloodmoon glassmorphism bio-link site with live Discord presence (Lanyard), video background, real view counter, theme switcher, particles & playlist-ready audio player | `HTML` `CSS` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/) |
+| [**@mostafa Bio-Link**](https://github.com/mostafa5712/mostafa5712.github.io) | Bloodmoon glassmorphism bio-link site with live Discord presence, video background, view counter & audio player | `HTML` `CSS` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/) |
+| [**Projects Hub**](https://mostafa5712.github.io/projects/) | Portal hosting all 6 interactive mini-apps (search & category filters) | `HTML` `CSS` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/) |
+| **VALO Crosshair Lab** | VALORANT crosshair designer with map tones, presets, favorites & real import/export codes | `Canvas` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/valo-crosshair/) |
+| **Aim Lab Web** | Gridshot, Flick, Tracking & Reaction Time trainer with SFX and saved high scores | `Canvas` `Web Audio` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/aim-lab-web/) |
+| **Focus Station** | Pomodoro timer + procedural ambient sound mixer & persistent task list | `Web Audio` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/focus-station/) |
+| **Discord Card Builder** | Live Lanyard profile card designer with PNG, HTML & Markdown export | `Lanyard` `Canvas` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/discord-card-builder/) |
+| **Vault Tools** | Offline dev toolbox (Password, JSON, Base64/URL, Gradients, SHA & Regex) | `Web Crypto` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/vault-tools/) |
+| **Gaming Hub** | Editable `games.json` game shelf with filters, ratings & live Discord badge | `JSON` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/projects/gaming-hub/) |
 | [**mycv**](https://github.com/mostafa5712/mycv) | Personal CV / resume webpage deployed via GitHub Pages with Python update helpers | `HTML` `Python` | [**Open&nbsp;↗**](https://mostafa5712.github.io/mycv/) |
 
 ---
