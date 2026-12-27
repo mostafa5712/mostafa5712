@@ -31,8 +31,8 @@ site:     https://mostafa5712.github.io
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| [**mostafa5712.github.io**](https://github.com/mostafa5712/mostafa5712.github.io) | Personal glassmorphism bio-link site with fullscreen video background, particle effects, custom audio player, and live Discord presence via Lanyard | `HTML` `CSS` `JavaScript` | [**Live Demo ↗**](https://mostafa5712.github.io/) |
-| [**mycv**](https://github.com/mostafa5712/mycv) | Personal CV / resume webpage deployed via GitHub Pages | `HTML` | [**Live Demo ↗**](https://mostafa5712.github.io/mycv/) |
+| [**mostafa5712.github.io**](https://github.com/mostafa5712/mostafa5712.github.io) | Personal glassmorphism bio-link site with fullscreen video background, particle effects, custom audio player, and live Discord presence via Lanyard | `HTML` `CSS` `JS` | [**Open&nbsp;↗**](https://mostafa5712.github.io/) |
+| [**mycv**](https://github.com/mostafa5712/mycv) | Personal CV / resume webpage deployed via GitHub Pages | `HTML` | [**Open&nbsp;↗**](https://mostafa5712.github.io/mycv/) |
 
 ---
 
@@ -42,7 +42,7 @@ site:     https://mostafa5712.github.io
 
   ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0d0d14)
   ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=0d0d14)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0d0d14)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=0d0d14)
   ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d0d14)
   ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=0d0d14)
 
